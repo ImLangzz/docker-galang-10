@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GALVZ INTERFACE</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono&display=swap');
+        
+        body {
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+            font-family: 'Roboto Mono', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-image: radial-gradient(circle, #2d2d2d 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .machine-panel {
+            background: linear-gradient(145deg, #222, #333);
+            border: 4px solid #555;
+            border-top: 15px solid #ff9800; /* Aksen Machine Orange */
+            padding: 30px;
+            width: 450px;
+            box-shadow: 10px 10px 0px #000;
+            position: relative;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ff9800;
+            font-size: 1.8em;
+            margin-top: 0;
+            border-bottom: 2px solid #555;
+            padding-bottom: 10px;
+        }
+
+        .data-row {
+            margin: 15px 0;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #444;
+            padding-bottom: 5px;
+        }
+
+        .label { color: #888; font-size: 0.8em; text-transform: uppercase; }
+        .value { color: #fff; font-weight: bold; }
+
+        .status-light {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: #00ff00;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #00ff00;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="machine-panel">
+        <h1>[GALVZ-CORE V.10]</h1>
+        <div class="data-row">
+            <span class="label">STUDENT:</span>
+            <span class="value">Galang nur yudhistira</span>
+        </div>
+        <div class="data-row">
+            <span class="label">Class:</span>
+            <span class="value">XI-RPL</span>
+        </div>
+        <div class="data-row">
+            <span class="label">number:</span>
+            <span class="value">10</span>
+        </div>
+        <div class="data-row">
+            <span class="label">Core Hobby:</span>
+            <span class="value">main MCGG(#1👑)</span>
+        </div>
+        <div class="status">
+            <span class="status-light"></span> SYSTEM ACTIVE
+        </div>
+    </div>
+</body>
+</html>~
